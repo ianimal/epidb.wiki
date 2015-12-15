@@ -3,21 +3,21 @@
 For each required component in the EpiDB pipelines, specify the version of each software component, including a link to the source or binary used to obtain it. This list should be kept up to date, as it will become the basis for a Docker container used to support EpiDB.
 
 ## tophat2
-*TopHat v2.0.9
+* TopHat v2.0.9
 
 ## fastqc
-*FastQC v0.10.1
+* FastQC v0.10.1
 
 ## samtools
-*Version: 0.1.19-44428cd
+* Version: 0.1.19-44428cd
 
 ## samtools
 
 ## tabix
-*Version: 0.2.5 (r1005)
+* Version: 0.2.5 (r1005)
 
 ## java
-*java 1.7
+* java 1.7
 
 ## gatk
 * GATK3.4
@@ -26,7 +26,7 @@ For each required component in the EpiDB pipelines, specify the version of each 
 * tabix-0.2.6
 
 ## sickle
-*sickle version 1.210
+* sickle version 1.210
 
 ## vcftools
 * vcftools_0.1.12b
