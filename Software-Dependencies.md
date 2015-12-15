@@ -32,8 +32,12 @@ For each required component in the EpiDB pipelines, specify the version of each 
 * vcftools_0.1.12b
 
 ## R
+* R version 3.0.2 (2013-09-25) -- "Frisbee Sailing"
 
-## BioConductor
+## BioConductor- I don't think we are using BioConductor
 
 ## ASE
-
+* ASE.analysis_auto_V1.R
+* REQUIRED PACKAGES:
+*lme4  version 1.40.0
+*qvalue  verison 1.1.7
