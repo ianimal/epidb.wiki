@@ -39,6 +39,7 @@ For each required component in the EpiDB pipelines, specify the version of each 
 ## ASE
 * ASE.analysis_auto_V1.R
 
-## R REQUIRED PACKAGES:
+## REQUIRED R PACKAGES for ASE.analysis_auto_V1.R:
 *lme4  version 1.40.0
+
 *qvalue  verison 1.1.7
