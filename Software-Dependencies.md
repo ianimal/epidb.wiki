@@ -8,6 +8,7 @@ For each required component in the EpiDB pipelines, specify the version of each 
 
 ## fastqc
 * FastQC v0.10.1
+* http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.10.1.zip
 
 ## samtools
 * Version: 0.1.19-44428cd
