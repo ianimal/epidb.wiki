@@ -4,6 +4,7 @@ For each required component in the EpiDB pipelines, specify the version of each 
 
 ## tophat2
 * TopHat v2.0.9
+* https://ccb.jhu.edu/software/tophat/downloads/tophat-2.0.9.Linux_x86_64.tar.gz
 
 ## fastqc
 * FastQC v0.10.1
@@ -11,13 +12,16 @@ For each required component in the EpiDB pipelines, specify the version of each 
 ## samtools
 * Version: 0.1.19-44428cd
 
-## samtools
-
 ## tabix
 * Version: 0.2.5 (r1005)
 
 ## java
 * java 1.7
+
+`java -version
+java version "1.7.0_71"
+Java(TM) SE Runtime Environment (build 1.7.0_71-b14)
+Java HotSpot(TM) 64-Bit Server VM (build 24.71-b01, mixed mode)`
 
 ## gatk
 * GATK3.4
