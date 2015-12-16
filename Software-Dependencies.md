@@ -6,6 +6,10 @@ For each required component in the EpiDB pipelines, specify the version of each 
 * TopHat v2.0.9
 * https://ccb.jhu.edu/software/tophat/downloads/tophat-2.0.9.Linux_x86_64.tar.gz
 
+## bowtie
+* Bowtie 2.2.3
+* http://sourceforge.net/projects/bowtie-bio/files/bowtie2/2.2.3/bowtie2-2.2.3-source.zip
+
 ## fastqc
 * FastQC v0.10.1
 * http://www.bioinformatics.babraham.ac.uk/projects/fastqc/fastqc_v0.10.1.zip
@@ -26,6 +30,8 @@ Java HotSpot(TM) 64-Bit Server VM (build 24.71-b01, mixed mode)`
 
 ## gatk
 * GATK3.4
+* Have to accept license agreement so no open access link
+* https://www.broadinstitute.org/gatk/download/auth?package=GATK-archive&version=3.4-0-g7e26428
 
 ## tabix
 * tabix-0.2.6
